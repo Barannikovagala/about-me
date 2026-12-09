@@ -310,3 +310,24 @@ img {
     flex-wrap: wrap;
     gap: 10px
 }
+.grid-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    border: 1px solid #9fb3c8
+}
+.grid-item {
+    border: 1rem;
+   border: 1px solid #6f8498;
+}
+.grid-demo {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: 
+     "head head"
+     "main side";
+    gap: 1rem; 
+}
+.area-head { grid-area: head;}
+.area-main { grid-area: main;}
+.area-side { grid-area: side;}
