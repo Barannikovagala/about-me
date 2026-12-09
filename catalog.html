@@ -13,7 +13,7 @@
 <body>
 
     <header>
-        <p>Учебный сайт студентов ИС-2К-25</p>
+        <p>Учебный сайт студента ИС-2К-25</p>
         <nav class="main-nav" aria-label="Главное меню">
             <ul>
                <li> <a href="index.html"> О нас</a></li>
@@ -31,13 +31,12 @@
         </nav>
     </header>
 
-    <main>
+    <main id="top">
 
         <h1>Каталог учебных направлений</h1>
 
         <p class="lead">
-            Выберите направление, которое хотите изучать дальше.
-            Карточки автоматически перестраиваются в зависимости
+            Выберите направление, которое хотите изучать дальше. Карточки автоматически перестраиваются в зависимости
             от ширины окна.
         </p>
 
@@ -45,6 +44,7 @@
 
             <!-- Карточка 1 -->
             <article class="product-card">
+                <span class="card-badge">Новинки</span>
 
                 <img src="фото/html.jpg" alt="HTML">
 
@@ -67,6 +67,7 @@
 
             <!-- Карточка 2 -->
             <article class="product-card">
+                <span class="card-badge">Выбор группы</span>
 
                 <img src="фото/css.jpg" alt="CSS">
 
@@ -178,7 +179,9 @@
             </article>
 
         </div>
-
+<p class="back-to-top">
+    <a href="#top">Наверх</a>
+</p>
     </main>
 
     <footer class="page-footer">

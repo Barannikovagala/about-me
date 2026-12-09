@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная позиционирования</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <P>Учебный сайт студента ИС-2К-25</P>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul>
+             <li> <a href="index.html"> О нас</a></li>
+            <li> <a href="hobby.html"> Наши увлечения</a></li>
+            <li> <a href="college.html">Наш колледж</a></li>
+            <li><a href="season.html">Любимое время года</a></li>
+            <li> <a href="schedule.html">Расписание</a></li>
+            <li> <a href="application.html">Заявка</a></li>
+            <li> <a href="club.html">Учебный клуб</a></li>
+            <li><a href="styles-check.html">Проверочная работа 14</a></li>
+            <li> <a href="flex-lab.html">Лабораторная Flexbox</a></li> 
+            <li> <a href="grid-lab.html">Лабораторная CSS Grid</a></li>
+            <li> <a href="catalog.html"> Каталог учебных направлений</a></li>    
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top">
+        <h1>Лабораторная позиционирования</h1>
+        <p class="lead">Исследуем relative, absolute и sticky.</p>
+
+        <!-- На следующем шаге сюда вставляется панель page-tools -->
+<nav class="page-tools" aria-label="Навигация по лабораторной">
+    <a href="#relative-demo">Relative и absolute</a>
+    <a href="#sticky-demo">Sticky</a>
+    <a href="#top">Наверх</a>
+</nav>
+        <section id="relative-demo">
+            <h2>Relative и absolute</h2>
+            <div class="position-box">
+                <span class="badge">Новинка</span>
+                <h3>Учебная карточка</h3>
+                <p>Значок размещён относительно этой карточки.</p>
+            </div>
+        </section>
+
+        <section id="sticky-demo" class="long-text">
+            <h2>Проверка прокрутки</h2>
+            <p>Уменьшите высоту окна и прокрутите страницу.</p>
+            <p>Добавьте сюда ещё 5 абзацев своего учебного текста, чтобы страница стала длинной.</p>
+            <p>Позиционирование элементов помогает создавать удобные и понятные страницы.</p>
+
+<p>Свойство static используется для обычного расположения элементов.</p>
+
+<p>Свойство relative позволяет смещать элемент относительно его исходного положения.</p>
+
+<p>Свойство absolute размещает элемент относительно ближайшего позиционированного предка.</p>
+
+<p>Свойство sticky позволяет закреплять элементы при прокрутке страницы.</p>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>Автор: Фамилия Имя. Учебная практика УП.09.</p>
+    </footer>
+
+</body>
+</html>
