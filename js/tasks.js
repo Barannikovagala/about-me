@@ -259,3 +259,116 @@ for (let i = 1; i <= 10; i++) {
 for (let i = 1; i <= 10; i++) {
     console.log(`8 × ${i} = ${8 * i}`);
 }
+// ===== Пара 24: функции и массивы =====
+// Задача 9. Функции
+
+// Создаём функцию greet с параметром name
+// Параметр name принимает имя пользователя
+function greet(name) {
+
+    // Возвращаем строку приветствия
+    // ${name} подставляет переданное имя
+    return `Привет, ${name}!`;
+}
+
+// Вызываем функцию, передаём имя "Анна"
+console.log(greet('Анна'));
+
+// Повторно вызываем функцию с именем "Пётр"
+console.log(greet('Пётр'));
+
+// Создаём функцию isEven с параметром number
+// Функция проверяет, является ли число чётным
+function isEven(number) {
+
+    // Оператор % находит остаток от деления
+    // Если остаток от деления на 2 равен 0,
+    // число является чётным и возвращается true
+    // Иначе возвращается false
+    return number % 2 === 0;
+}
+
+// Проверяем число 10
+console.log(isEven(10));
+
+// Проверяем число 7
+console.log(isEven(7));
+// Проверяем область видимости
+function test() {
+    const inside = 'внутри';
+    console.log(inside);
+}
+
+test();
+
+// console.log(inside);
+// Функция оценки по баллам
+function getMark(points) {
+    if (points < 0 || points > 100) {
+        return 'Баллы должны быть от 0 до 100';
+    } else if (points >= 90) {
+        return 5;
+    } else if (points >= 75) {
+        return 4;
+    } else if (points >= 60) {
+        return 3;
+    } else {
+        return 2;
+    }
+}
+
+console.log(getMark(95));
+console.log(getMark(80));
+console.log(getMark(65));
+console.log(getMark(30));
+// Задача 10. Стрелочные функции
+
+const square = (x) => x * x;
+const celsiusToFahrenheit = (c) => c * 9 / 5 + 32;
+const addNumbers = (a, b) => a + b;
+
+console.log(square(7));
+console.log(celsiusToFahrenheit(20));
+console.log(addNumbers(2, 3));
+// Задача 11. Массивы
+
+const subjects = ['Математика', 'Информатика', 'Физика'];
+
+console.log(subjects.length);
+console.log(subjects[0]);
+console.log(subjects[subjects.length - 1]);
+
+subjects.push('История');
+console.log(subjects);
+
+const removed = subjects.pop();
+console.log('Удалили:', removed);
+
+console.log(subjects[10]);
+
+// Задача 12. map и filter
+
+const numbers = [3, 8, 12, 5, 20, 1];
+
+const doubled = numbers.map((x) => x * 2);
+
+const big = numbers.filter((x) => x > 5);
+
+console.log(doubled);
+console.log(big);
+console.log(numbers);
+
+// Функция среднего балла
+function getAverage(list) {
+    const sumGrades = list.reduce((sum, grade) => sum + grade, 0);
+    return sumGrades / list.length;
+}
+// Самостоятельная часть пары 24
+function analyzeGrades(list) {
+console.log('Количество оценок:', list.length);
+const averageGrade = getAverage(list);
+console.log('Средний балл:', averageGrade.toFixed(2));
+const twos = list.filter((grade) => grade === 2);
+console.log('Количество двоек:', twos.length);
+}
+analyzeGrades([5, 4, 3, 5, 2]);

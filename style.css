@@ -774,3 +774,18 @@ img {
         grid-template-columns: 1fr;
     }
 }
+body > h1,
+body > p {
+    width: min(100% - 2rem, 70rem);
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+body > :not(header):not(script) {
+    width: min(100% - 2rem, 70rem);
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
