@@ -827,3 +827,42 @@ body {
     #slider-image {
     border: 1px solid #ccc;
 }
+body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        input {
+            display: block;
+            margin: 8px 0 15px;
+            padding: 8px;
+        }
+
+        button {
+            padding: 8px;
+            margin: 5px 3px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: red;
+        }
+
+        .success {
+            color: green;
+        }
+
+        .dark {
+            background-color: #222;
+            color: white;
+        }
+
+        .dark input {
+            background-color: #444;
+            color: white;
+        }
+
+        .dark button {
+            background-color: #444;
+            color: white;
+        }
