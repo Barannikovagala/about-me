@@ -866,3 +866,45 @@ body {
             background-color: #444;
             color: white;
         }
+    api-lab.html  body {
+        font-family: Arial, sans-serif;
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 15px;
+    }
+
+    .card {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 8px;
+        background: #f7f7f7;
+    }
+
+    button {
+        padding: 10px;
+        margin-bottom: 15px;
+        cursor: pointer;
+    }
+
+    .error {
+        color: red;
+    }
+.card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
