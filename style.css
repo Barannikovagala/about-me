@@ -908,3 +908,32 @@ body {
     color: #555;
     line-height: 1.5;
 }
+      jquery-lab.html   body {
+            font-family: Arial, sans-serif;
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+
+        section {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        button, input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        #info-box {
+            background: lightblue;
+            padding: 15px;
+        }
+
+        .card {
+            border: 1px solid #aaa;
+            padding: 10px;
+            margin: 10px 0;
+            background: lightgoldenrodyellow;
+        }

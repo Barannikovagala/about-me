@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Практика jQuery</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-lab.js" defer></script>
+
+</head>
+<body>
+<header>
+    <p>Учебный сайт студента ИС-2К-25</p>
+  <nav class="main-nav" aria-label="Главное меню">
+  <ul>
+    <li><a href="index.html">О нас</a></li>
+    <li><a href="hobby.html"> Наши увлечения</a> </li>
+    <li><a href="college.html">Наш колледж</a>  </li>
+    <li><a href="season.html">Любимое время года</a> </li>
+    <li><a href="schedule.html">Расписание</a> </li>
+    <li><a href="application.html">Заявка</a></li>
+    <li> <a href="club.html">Учебный клуб</a></li>
+    <li><a href="styles-check.html">Проверочная работа 14</a></li>
+    <li> <a href="flex-lab.html">Лабораторная Flexbox</a></li> 
+    <li> <a href="grid-lab.html">Лабораторная CSS Grid</a></li>
+    <li> <a href="catalog.html"> Каталог учебных направлений</a></li>
+    <li> <a href="position-lab.html">Лабораторная позиционирования</a></li>
+    <li> <a href="responsive-lab.html">Лаборатория адаптивности</a></li>  
+     <li> <a href="form-style-lab.html">CSS оформление форм состояния и доступность </a></li>
+     <li><a href="project.html" aria-current="page">Проект</a></li> 
+     <li> <a href="js-lab.html">Лаборатория JavaScript </a></li> 
+      <li> <a href="dom-lab.html"> Лаборатория DOM</a></li>
+      <li> <a href="samostDOM.html"> Самостоятельная работа DOM</a></li>
+      <li> <a href="events-lab.html">JavaScript: события</a></li>
+      <li><a href="interactive-lab.html">Практика JavaScript</a></li>
+       <li> <a href="form-lab.html">Проверка форм</a></li>
+       <li> <a href="api-lab.html"> Работа с API</a></li>
+       <li> <a href="jquery-lab.html">Практика jQuery</a></li>
+  </ul>
+  </nav>
+  </header>
+    <h1 id="title">Изучаем jQuery</h1>
+
+    <section>
+        <h2>Задача 1. Изменение текста</h2>
+        <p id="message">Исходный текст</p>
+        <button id="change-btn">Изменить текст</button>
+    </section>
+
+    <section>
+        <h2>Задача 2. Скрытие блока</h2>
+        <div id="info-box">Этот блок можно скрывать.</div>
+        <button id="hide-btn">Скрыть</button>
+        <button id="show-btn">Показать</button>
+        <button id="toggle-btn">Переключить</button>
+    </section>
+
+    <section>
+        <h2>Задача 3. Приветствие</h2>
+        <input id="name-input" placeholder="Введите имя">
+        <button id="hello-btn">Поздороваться</button>
+        <p id="hello-result"></p>
+    </section>
+
+    <section>
+        <h2>Задача 4. AJAX</h2>
+        <button id="load-btn">Загрузить данные</button>
+        <div id="users"></div>
+    </section>
+<section>
+    <h2>Информация о курсе</h2>
+
+    <button id="course-btn">Показать / скрыть</button>
+
+    <div id="course-info" style="display: none;">
+        <p id="discipline"></p>
+        <p id="group"></p>
+        <p id="student"></p>
+    </div>
+</section>
+</body>
+<footer class="page-footer">
+
+        <p>
+            Автор: Баранникова Галина УП.09.
+        </p>
+
+    </footer>
+
+</html>
